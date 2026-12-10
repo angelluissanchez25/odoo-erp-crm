@@ -327,10 +327,8 @@ Un cambio de versión mayor de Odoo o PostgreSQL requiere un procedimiento espec
 | ID | Síntoma | Causa | Solución y verificación |
 |---|---|---|---|
 | INC-001 | Odoo no arranca; acceso al socket 8069 denegado | Puerto ocupado o reservado: causa concreta no confirmada | Cambiar `ODOO_PORT` a 8070 y ejecutar `docker compose up -d`. Ambos contenedores quedaron `Up`. |
-| INC-002 | HTTP 500 al acceder a Odoo y al gestor | El parámetro `utm_source=chatgpt.com` provocó un error de dominio de cookie en localhost, identificado en los logs de Werkzeug | Escribir manualmente la dirección `http://127.0.0.1:8070` sin parámetros. Acceso normal y gestor deshabilitado verificados. |
 
 ![INC-001: error de puerto](docs/capturas/03-error-puerto.png)
-![INC-002: error HTTP 500](docs/capturas/18-incidencia-localhost-500.png)
 
 Otras incidencias previsibles (no producidas durante la práctica):
 
